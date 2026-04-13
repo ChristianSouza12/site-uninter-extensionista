@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartilha Digital - Inclusão Tecnológica</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: white;
+      padding: 48px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    nav {
+      background: white;
+      padding: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1d4ed8;
+      font-weight: bold;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #dbeafe;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 32px auto;
+    }
+
+    .intro, .quiz, .contato {
+      background: white;
+      padding: 24px;
+      border-radius: 16px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      margin-bottom: 24px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 16px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      border-top: 6px solid #2563eb;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      color: #1d4ed8;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li + li {
+      margin-top: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+      margin-top: 16px;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .quiz p {
+      margin-bottom: 12px;
+      font-weight: bold;
+    }
+
+    .quiz label {
+      display: block;
+      margin-bottom: 10px;
+      background: #eff6ff;
+      padding: 10px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    #resultadoQuiz {
+      margin-top: 16px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: #4b5563;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cartilha Digital de Inclusão Tecnológica</h1>
+    <p>
+      Um site simples para ajudar iniciantes a usar o celular e a internet com mais segurança e autonomia.
+    </p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#temas">Temas</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#contato">Dicas Finais</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="intro" id="sobre">
+      <h2>Sobre o projeto</h2>
+      <p>
+        Esta cartilha digital foi criada para apoiar pessoas da comunidade local que desejam aprender noções básicas sobre tecnologia.
+        O objetivo é apresentar conteúdos simples sobre uso do celular, internet, e-mail, WhatsApp e segurança digital.
+      </p>
+      <button class="btn" id="btnMensagem">Clique para ver uma mensagem de incentivo</button>
+      <p id="mensagem"></p>
+    </section>
+
+    <section id="temas">
+      <div class="cards">
+        <article class="card">
+          <h3>1. Como criar um e-mail</h3>
+          <ul>
+            <li>Acesse um serviço de e-mail, como Gmail.</li>
+            <li>Clique em “Criar conta”.</li>
+            <li>Preencha seus dados com atenção.</li>
+            <li>Guarde sua senha em local seguro.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>2. Como usar o WhatsApp</h3>
+          <ul>
+            <li>Baixe o aplicativo na loja do celular.</li>
+            <li>Cadastre seu número de telefone.</li>
+            <li>Adicione contatos para conversar.</li>
+            <li>Evite clicar em links suspeitos.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>3. Pesquisar no Google</h3>
+          <ul>
+            <li>Abra o navegador do celular.</li>
+            <li>Digite o que deseja procurar.</li>
+            <li>Leia com calma os resultados.</li>
+            <li>Prefira sites conhecidos e confiáveis.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>4. Segurança na internet</h3>
+          <ul>
+            <li>Não compartilhe senhas.</li>
+            <li>Desconfie de promoções exageradas.</li>
+            <li>Não informe dados bancários em links desconhecidos.</li>
+            <li>Peça ajuda quando tiver dúvida.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiz" id="quiz">
+      <h2>Quiz rápido</h2>
+      <p id="perguntaQuiz"></p>
+      <div id="opcoesQuiz"></div>
+      <button class="btn" id="btnResponder">Responder</button>
+      <p id="resultadoQuiz"></p>
+      <p id="progressoQuiz"></p>
+    </section>
+
+    <section class="contato" id="contato">
+      <h2>Dicas finais</h2>
+      <p>
+        Aprender tecnologia é um processo. O mais importante é praticar com calma, pedir ajuda quando necessário e usar a internet com atenção.
+      </p>
+      <p>
+        Pequenos aprendizados no dia a dia podem trazer mais autonomia, comunicação e acesso à informação.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto acadêmico de extensão - Inclusão Digital</p>
+  </footer>
+
+  <script>
+    const btnMensagem = document.getElementById('btnMensagem');
+    const mensagem = document.getElementById('mensagem');
+    const perguntaQuiz = document.getElementById('perguntaQuiz');
+    const opcoesQuiz = document.getElementById('opcoesQuiz');
+    const resultadoQuiz = document.getElementById('resultadoQuiz');
+    const progressoQuiz = document.getElementById('progressoQuiz');
+    const btnResponder = document.getElementById('btnResponder');
+
+    const perguntas = [
+      {
+        pergunta: 'Qual atitude é mais segura na internet?',
+        opcoes: [
+          'Clicar em qualquer link recebido por mensagem',
+          'Verificar se o site é confiável antes de informar dados',
+          'Compartilhar sua senha com conhecidos'
+        ],
+        correta: 1
+      },
+      {
+        pergunta: 'Ao criar uma senha, o ideal é:',
+        opcoes: [
+          'Usar uma senha fácil como 123456',
+          'Usar uma senha forte e não compartilhar com outras pessoas',
+          'Anotar a senha em qualquer papel e deixar visível'
+        ],
+        correta: 1
+      },
+      {
+        pergunta: 'Para pesquisar uma informação no Google, você deve:',
+        opcoes: [
+          'Digitar o assunto com clareza na busca',
+          'Esperar o celular adivinhar sozinho',
+          'Abrir apenas redes sociais'
+        ],
+        correta: 0
+      },
+      {
+        pergunta: 'Antes de baixar um aplicativo, o mais seguro é:',
+        opcoes: [
+          'Baixar de qualquer link enviado por desconhecidos',
+          'Baixar apenas pela loja oficial do celular',
+          'Pedir para qualquer pessoa instalar'
+        ],
+        correta: 1
+      },
+      {
+        pergunta: 'No WhatsApp, ao receber uma mensagem suspeita, você deve:',
+        opcoes: [
+          'Clicar no link imediatamente',
+          'Encaminhar para todos os contatos',
+          'Desconfiar e verificar antes de abrir'
+        ],
+        correta: 2
+      },
+      {
+        pergunta: 'Qual dessas opções ajuda a proteger seus dados?',
+        opcoes: [
+          'Não informar dados pessoais em sites desconhecidos',
+          'Compartilhar CPF em qualquer promoção',
+          'Usar a mesma senha para tudo e contar para amigos'
+        ],
+        correta: 0
+      },
+      {
+        pergunta: 'Para criar um e-mail, você precisa:',
+        opcoes: [
+          'Escolher um serviço de e-mail e preencher seus dados',
+          'Ter obrigatoriamente um computador caro',
+          'Pagar para cada mensagem enviada'
+        ],
+        correta: 0
+      },
+      {
+        pergunta: 'Quando um site parece estranho, o ideal é:',
+        opcoes: [
+          'Continuar normalmente e informar seus dados',
+          'Sair do site e buscar uma fonte confiável',
+          'Ignorar todos os avisos do navegador'
+        ],
+        correta: 1
+      },
+      {
+        pergunta: 'Uma boa prática ao usar tecnologia é:',
+        opcoes: [
+          'Pedir ajuda quando tiver dúvida',
+          'Mexer sem atenção em qualquer configuração',
+          'Confiar em qualquer mensagem recebida'
+        ],
+        correta: 0
+      },
+      {
+        pergunta: 'A inclusão digital ajuda as pessoas a:',
+        opcoes: [
+          'Ter mais acesso à informação e comunicação',
+          'Usar menos conhecimento no dia a dia',
+          'Evitar qualquer contato com tecnologia'
+        ],
+        correta: 0
+      }
+    ];
+
+    let indiceAtual = 0;
+
+    btnMensagem.addEventListener('click', function () {
+      mensagem.textContent = 'Você é capaz de aprender tecnologia no seu tempo. Continue praticando.';
+    });
+
+    function carregarPergunta() {
+      const atual = perguntas[indiceAtual];
+      perguntaQuiz.textContent = atual.pergunta;
+      opcoesQuiz.innerHTML = '';
+      resultadoQuiz.textContent = '';
+      progressoQuiz.textContent = `Pergunta ${indiceAtual + 1} de ${perguntas.length}`;
+
+      atual.opcoes.forEach((opcao, index) => {
+        const label = document.createElement('label');
+        label.innerHTML = `<input type="radio" name="pergunta" value="${index}"> ${opcao}`;
+        opcoesQuiz.appendChild(label);
+      });
+    }
+
+    btnResponder.addEventListener('click', function () {
+      const respostaSelecionada = document.querySelector('input[name="pergunta"]:checked');
+
+      if (!respostaSelecionada) {
+        resultadoQuiz.textContent = 'Selecione uma opção antes de responder.';
+        return;
+      }
+
+      const resposta = Number(respostaSelecionada.value);
+
+      if (resposta === perguntas[indiceAtual].correta) {
+        resultadoQuiz.textContent = 'Resposta correta.';
+
+        setTimeout(() => {
+          indiceAtual++;
+
+          if (indiceAtual < perguntas.length) {
+            carregarPergunta();
+          } else {
+            perguntaQuiz.textContent = 'Parabéns! Você concluiu o quiz de inclusão digital.';
+            opcoesQuiz.innerHTML = '';
+            resultadoQuiz.textContent = 'Você finalizou todas as 10 perguntas com sucesso.';
+            progressoQuiz.textContent = 'Quiz concluído.';
+            btnResponder.style.display = 'none';
+          }
+        }, 800);
+      } else {
+        resultadoQuiz.textContent = 'Resposta incorreta. Tente novamente para avançar.';
+      }
+    });
+
+    carregarPergunta();
+  </script>
+</body>
+</html>
