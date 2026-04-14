@@ -2,6 +2,8 @@
 
 Projeto desenvolvido com o objetivo de promover a inclusão digital por meio de uma cartilha simples e acessível, voltada para iniciantes no uso de celular e internet.
 
+https://site-uninter-extensionista.vercel.app/
+
 ---
 
 ## 🎯 Objetivo
